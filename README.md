@@ -1,1 +1,1 @@
-# bday-bot-
+# bdaybot.py
